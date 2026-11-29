@@ -5,6 +5,12 @@
   <img alt="Mayor - AI and NLP Engineer" src="https://raw.githubusercontent.com/mayorXBT/mayorXBT/main/light.svg">
 </picture>
 
+<div align="center">
+
+[![Sponsor](https://img.shields.io/badge/sponsor-mayorXBT-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/mayorXBT)
+
+</div>
+
 <!-- GitHub streak -->
 <div align="center">
   <picture>
