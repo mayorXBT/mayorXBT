@@ -49,9 +49,9 @@
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/mayorxbt"><img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=0A101F" alt="Mayor on Instagram"></a>
   &nbsp;&nbsp;
-  <a href="https://mayor.substack.com"><img src="https://img.shields.io/badge/Substack-0A101F?style=for-the-badge&logo=substack&logoColor=FF6719&labelColor=0A101F" alt="Mayor's Substack"></a>
+  <a href="https://mayorxd.substack.com"><img src="https://img.shields.io/badge/Substack-0A101F?style=for-the-badge&logo=substack&logoColor=FF6719&labelColor=0A101F" alt="Mayor's Substack"></a>
   &nbsp;&nbsp;
-  <a href="https://mayor.polyweb.pro/"><img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=0A101F" alt="Mayor's portfolio"></a>
+  <a href="https://mayorxbt.com"><img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=0A101F" alt="Mayor's portfolio"></a>
   &nbsp;&nbsp;
   <a href="mailto:mayor@ghoste.trade"><img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email Mayor"></a>
 </div>
