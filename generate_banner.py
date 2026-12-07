@@ -26,8 +26,8 @@ INFO_ROWS = [
     ("Core.Database", "PostgreSQL"),
     ("Core.Infra", "Vercel, Railway, Docker, GitHub Actions"),
     ("Grid.Mail", "mayor@ghoste.trade"),
-    ("Grid.Portfolio", "mayor.polyweb.pro"),
-    ("Grid.Substack", "mayor.substack.com"),
+    ("Grid.Portfolio", "mayorxbt.com"),
+    ("Grid.Substack", "mayorxd.substack.com"),
     ("Grid.GitHub", "github.com/mayorXBT"),
 ]
 
